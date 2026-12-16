@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 240px; font-family: sans-serif; padding: 12px; }
+    input, button { width: 100%; box-sizing: border-box; margin-top: 8px; padding: 8px; }
+    button { background: #2563eb; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+    button.clear { background: #dc2626; margin-top: 6px; }
+    p { font-size: 12px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <strong>Set MSISDN Cookie</strong>
+  <input type="text" id="msisdnInput" placeholder="e.g. 213550123456" />
+  <button id="saveBtn">Set Cookie</button>
+  <button id="clearBtn" class="clear">Clear Cookie</button>
+  <p id="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
