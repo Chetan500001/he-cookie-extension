@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Page MSISDN Cookie Setter",
+  "version": "1.0",
+  "permissions": ["cookies"],
+  "host_permissions": ["https://*.github.io/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
